@@ -4,7 +4,11 @@ A simple browser-based color flipper that generates a random six-digit hexadecim
 
 ## Live Site
 
-Live deployment URL not provided yet.
+[View the live site](https://colorr-flipperr.vercel.app/)
+
+## Screenshot
+
+![Color Flipper live site screenshot](./color-flipper-live.png)
 
 ## Features
 
